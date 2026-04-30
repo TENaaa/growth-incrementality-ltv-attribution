@@ -1,0 +1,33 @@
+﻿attribution_model,placement_name,attributed_revenue,revenue_share
+first_touch,活动承接页,37099.36,0.1941
+first_touch,用车权益商城入口,36082.89,0.1888
+first_touch,App Push,30298.25,0.1585
+first_touch,内容推文,30130.69,0.1577
+first_touch,爱车板块入口,28266.4,0.1479
+first_touch,首页Banner,17524.85,0.0917
+first_touch,短信提醒,9529.33,0.0499
+first_touch,外部搜索广告,2172.19,0.0114
+last_touch,活动承接页,42144.12,0.2205
+last_touch,用车权益商城入口,35257.21,0.1845
+last_touch,App Push,34452.88,0.1803
+last_touch,爱车板块入口,27930.73,0.1462
+last_touch,内容推文,24519.02,0.1283
+last_touch,首页Banner,17058.35,0.0893
+last_touch,短信提醒,8982.67,0.047
+last_touch,外部搜索广告,758.98,0.004
+linear,活动承接页,37859.72,0.1981
+linear,用车权益商城入口,37326.12,0.1953
+linear,App Push,34677.13,0.1815
+linear,爱车板块入口,27967.12,0.1463
+linear,内容推文,26295.78,0.1376
+linear,首页Banner,16842.06,0.0881
+linear,短信提醒,8565.82,0.0448
+linear,外部搜索广告,1570.21,0.0082
+time_decay,活动承接页,38666.78,0.2023
+time_decay,用车权益商城入口,37111.05,0.1942
+time_decay,App Push,34495.01,0.1805
+time_decay,爱车板块入口,27703.12,0.145
+time_decay,内容推文,25861.17,0.1353
+time_decay,首页Banner,17035.33,0.0891
+time_decay,短信提醒,8759.31,0.0458
+time_decay,外部搜索广告,1472.19,0.0077

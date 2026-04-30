@@ -1,0 +1,9 @@
+﻿placement_type,placement_name,channel_family,spend,exposures,clicks,buyers,orders,gross_revenue,gross_margin,cac,cpa,roas,margin_roas,payback_day
+my_car_tab,爱车板块入口,owned_app,20.05,986,378.0,75,94,30065.68,13203.19,0.27,0.21,1499.54,658.51,7.0
+benefit_mall_entry,用车权益商城入口,owned_app,42.46,1379,620.0,98,121,38666.91,16870.44,0.43,0.35,910.67,397.33,10.0
+campaign_landing,活动承接页,owned_app,65.1,1060,466.0,85,102,37428.72,16538.66,0.77,0.64,574.94,254.05,8.0
+content_post,内容推文,content,48.89,1190,445.0,62,82,23950.19,10726.91,0.79,0.6,489.88,219.41,7.0
+home_banner,首页Banner,owned_app,73.48,1436,608.0,87,100,16478.95,6818.76,0.84,0.73,224.26,92.8,7.0
+push,App Push,message,176.49,1718,735.0,110,130,34717.36,14692.45,1.6,1.36,196.71,83.25,5.0
+sms,短信提醒,message,118.38,525,253.0,32,37,8194.24,4375.64,3.7,3.2,69.22,36.96,6.0
+external_search,外部搜索广告,paid_media,323.26,261,88.0,8,11,1601.91,649.41,40.41,29.39,4.96,2.01,9.0

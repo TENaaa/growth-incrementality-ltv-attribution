@@ -1,0 +1,4 @@
+﻿variant,users,avg_pre_ltv,avg_post_ltv,avg_delta_ltv,buyers,buyer_rate,incremental_ltv_vs_holdout,did_ltv_vs_control,incremental_buyer_rate_vs_holdout,did_buyer_rate_vs_control
+holdout,803,46.27,1.2,-45.07,4,0.005,0.0,-5.61,0.0,-0.045
+control,2122,46.84,7.38,-39.46,106,0.05,5.61,0.0,0.045,0.0
+treatment,2075,46.03,32.41,-13.62,431,0.2077,31.45,25.84,0.2027,0.1577

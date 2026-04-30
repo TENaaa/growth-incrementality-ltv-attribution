@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "growth-incrementality-ltv-attribution"
+version = "0.1.0"
+description = "Synthetic owner app benefit services growth, incrementality, LTV and attribution analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+]
+
+[project.scripts]
+growth-ltv = "growth_ltv.__main__:main"
